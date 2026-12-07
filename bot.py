@@ -31,8 +31,6 @@ FEEDS = {
     "Cripto Contador · YouTube": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCMRtM4Gx0QfrK7gPq0aeGA",
     "Cripto Contador · Blog": "https://cripto-contador.com/feed/",
 
-    "Bitunix": "https://blog.bitunix.com/en/feed/",
-
     "BeInCrypto": "https://es.beincrypto.com/feed/",
     "Bit2Me News": "https://news.bit2me.com/feed/",
     "iProfesional": "https://www.iprofesional.com/rss/finanzas",
@@ -65,18 +63,44 @@ HORA_PRECIOS = 9           # mensaje con cotizaciones (None para desactivar)
 HORA_RESUMEN = 21          # resumen de titulares del dia (None para desactivar)
 
 # Mensaje del sponsor: horas del dia en que se publica (lista vacia = desactivado)
-HORAS_SPONSOR = [13, 19]
+HORAS_SPONSOR = [13]
 # Imagen del sponsor (dejar "" para enviarlo como texto simple).
 # Podes subir el archivo a este mismo repositorio y usar la direccion "raw".
 IMAGEN_SPONSOR = ""
 MENSAJE_SPONSOR = (
-    "<b>Operá en Bitunix</b>\n\n"
-    "Es el exchange que uso a diario para operar futuros y spot. "
-    "Si querés abrir cuenta, podés hacerlo desde acá con el código "
-    "<b>CRIPTOCONTADOR</b>:\n\n"
-    "https://www.bitunix.com/register?vipCode=CRIPTOCONTADOR\n\n"
+    "<b>Operá en Bybit</b>\n\n"
+    "Somos partner oficial de Bybit. En Argentina el servicio local lo presta "
+    "Luzpay S.A., PSAV registrado ante CNV con el N.º 48: no es una licencia "
+    "integral ni garantiza los fondos, pero es más de lo que muestra la "
+    "mayoría.\n\n"
+    "Si querés abrir cuenta:\n"
+    "https://partner.bybit.com/b/169032\n\n"
     "<i>Enlace de referido. Operar con apalancamiento implica riesgo de "
     "perder el capital invertido.</i>"
+)
+
+# Articulo del blog sobre Bybit: dias de la semana y hora en que se publica.
+# Los dias van de 0 (lunes) a 6 (domingo). Lista vacia = desactivado.
+DIAS_BYBIT_ARTICULO = [0, 3]   # lunes y jueves
+HORA_BYBIT_ARTICULO = 19       # 19:00 (None para desactivar)
+# Si esta en True, los dias que sale el articulo no se manda ademas el
+# mensaje corto del sponsor (evita dos mensajes de Bybit el mismo dia).
+EVITAR_BYBIT_DUPLICADO = True
+MENSAJE_BYBIT_ARTICULO = (
+    "<b>Bybit desde Argentina: qué es local y qué es internacional</b>\n\n"
+    "Escribí una guía sobre cómo funciona el ecosistema de Bybit para alguien "
+    "que opera desde acá: qué entidad presta cada servicio, cuánto cuesta la "
+    "Card y qué límites tiene, y por qué usar una cuenta del exterior no hace "
+    "desaparecer las obligaciones fiscales.\n\n"
+    "El dato que conviene tener claro: el servicio local lo presta Luzpay S.A., "
+    "PSAV registrado ante CNV con el N.º 48. Eso no es una licencia integral "
+    "ni garantiza los fondos.\n\n"
+    "Leela completa:\n"
+    "https://cripto-contador.com/analisis-tecnico/"
+    "bybit-argentinay-su-ecosistema-internacional/\n\n"
+    "Para abrir cuenta:\n"
+    "https://partner.bybit.com/b/169032\n\n"
+    "<i>Contenido en colaboración con Bybit. Enlace de referido.</i>"
 )
 
 # Mensaje de Earn2Trade: dias de la semana y hora en que se publica.
@@ -244,6 +268,9 @@ def enviar_sponsor(estado: dict, ahora: datetime) -> None:
     pendientes = [h for h in HORAS_SPONSOR if ahora.hour >= h]
     if not pendientes:
         return
+    # Los dias que sale el articulo de Bybit, el mensaje corto no se manda.
+    if EVITAR_BYBIT_DUPLICADO and ahora.weekday() in DIAS_BYBIT_ARTICULO:
+        return
     hora_objetivo = max(pendientes)
     marca = f"{hoy()}-{hora_objetivo}"
     if estado.get("sponsor_enviado") == marca:
@@ -258,6 +285,23 @@ def enviar_sponsor(estado: dict, ahora: datetime) -> None:
     if ok:
         estado["sponsor_enviado"] = marca
         print("Enviado el mensaje del sponsor.")
+
+
+def enviar_bybit_articulo(estado: dict, ahora: datetime) -> None:
+    """Articulo del blog sobre Bybit, los dias configurados en
+    DIAS_BYBIT_ARTICULO. Si la tanda falla, se recupera en la siguiente
+    ronda del mismo dia."""
+    if HORA_BYBIT_ARTICULO is None or not DIAS_BYBIT_ARTICULO:
+        return
+    if ahora.weekday() not in DIAS_BYBIT_ARTICULO:
+        return
+    if ahora.hour < HORA_BYBIT_ARTICULO:
+        return
+    if estado.get("bybit_articulo_enviado") == hoy():
+        return
+    if enviar(MENSAJE_BYBIT_ARTICULO):
+        estado["bybit_articulo_enviado"] = hoy()
+        print("Enviado el articulo de Bybit.")
 
 
 def enviar_earn2trade(estado: dict, ahora: datetime) -> None:
@@ -358,6 +402,7 @@ def main() -> int:
         if HORA_RESUMEN is not None and ahora.hour >= HORA_RESUMEN:
             enviar_resumen(estado)
         enviar_sponsor(estado, ahora)
+        enviar_bybit_articulo(estado, ahora)
         enviar_earn2trade(estado, ahora)
 
     if en_silencio(ahora):
