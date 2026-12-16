@@ -55,9 +55,15 @@ PREFIJO_PROPIO = "Cripto Contador"
 
 ZONA = ZoneInfo("America/Argentina/Buenos_Aires")
 
-# Horario de silencio: no se publica entre estas horas (acumula y sale despues).
+# Horario de silencio: entre estas horas SI se publica, pero sin sonido ni
+# aviso en el telefono de los suscriptores (Telegram lo entrega callado).
+# Antes directamente no se publicaba, pero como GitHub atrasa las rondas y a
+# veces la unica del dia cae de madrugada, se perdian todas las noticias.
 SILENCIO_DESDE = 0         # 00:00
 SILENCIO_HASTA = 8         # 08:00
+
+# Se activa solo durante esas horas. No se toca a mano.
+MODO_SILENCIOSO = False
 
 HORA_PRECIOS = 9           # mensaje con cotizaciones (None para desactivar)
 HORA_RESUMEN = 21          # resumen de titulares del dia (None para desactivar)
@@ -215,6 +221,7 @@ def enviar(texto: str) -> bool:
                 "text": texto,
                 "parse_mode": "HTML",
                 "disable_web_page_preview": False,
+                "disable_notification": MODO_SILENCIOSO,
             },
             timeout=30,
         )
@@ -250,7 +257,8 @@ def enviar_foto(imagen: str, pie: str) -> bool:
         r = requests.post(
             f"https://api.telegram.org/bot{TOKEN}/sendPhoto",
             json={"chat_id": CHAT_ID, "photo": imagen, "caption": pie,
-                  "parse_mode": "HTML"},
+                  "parse_mode": "HTML",
+                  "disable_notification": MODO_SILENCIOSO},
             timeout=30,
         )
     except requests.RequestException as e:
@@ -385,8 +393,14 @@ def anotar_en_resumen(estado: dict, titulo: str) -> None:
 
 
 def main() -> int:
+    global MODO_SILENCIOSO
     ahora = datetime.now(ZONA)
     estado = cargar_estado()
+
+    # De madrugada se publica igual, pero sin despertar a nadie.
+    MODO_SILENCIOSO = en_silencio(ahora)
+    if MODO_SILENCIOSO:
+        print(f"Ronda nocturna ({ahora:%H:%M}): se publica sin notificacion.")
 
     # Modo "solo propios": revisa unicamente el blog y YouTube, sin mensajes fijos.
     solo_propios = os.environ.get("SOLO_PROPIOS") == "1"
@@ -404,11 +418,6 @@ def main() -> int:
         enviar_sponsor(estado, ahora)
         enviar_bybit_articulo(estado, ahora)
         enviar_earn2trade(estado, ahora)
-
-    if en_silencio(ahora):
-        guardar_estado(estado)
-        print(f"Silencio nocturno ({ahora:%H:%M}): las noticias quedan en cola.")
-        return 0
 
     vistos = set(estado["vistos"])
     primera_vez = not estado["inicializado"]
