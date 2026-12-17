@@ -1,14 +1,5 @@
 {
  "vistos": [
-  "https://es.beincrypto.com/?p=548705",
-  "https://news.bit2me.com/cripto-planes-401k-casa-blanca-revision-laboral/",
-  "https://news.bit2me.com/ethereum-frena-glamsterdam-hoodi-riesgos-contratos/",
-  "https://www.iprofesional.com/finanzas/468494-como-cambio-el-inversor-argentino-y-que-buscan-hoy-quienes-entran-al-mundo-cripto",
-  "https://www.iprofesional.com/finanzas/468726-6-senales-que-espera-la-city-para-que-el-riesgo-pais-se-aleje-de-los-1000-puntos",
-  "https://www.iprofesional.com/finanzas/468799-el-gobierno-busca-renovar-105-billones-de-deuda-y-cae-el-riesgo-pais",
-  "https://www.iprofesional.com/finanzas/468780-bonos-argentinos-fuerte-caida-salto-riesgo-pais-alerta-mercado-noviembre-2026",
-  "https://www.iprofesional.com/actualidad/468785-cruceros-a-brasil-2027-precios-destinos-y-por-que-hay-pocas-plazas",
-  "https://www.iprofesional.com/finanzas/468711-cuales-acciones-del-merval-necesitan-subir-hasta-100-para-recuperar-lo-perdido-en-2026",
   "https://www.iprofesional.com/finanzas/468753-chances-de-reeleccion-de-milei-caen-debajo-del-50-por-ciento-segun-mercado-de-bonos",
   "https://cripto-contador.com/?p=4951",
   "https://es.beincrypto.com/?p=548755",
@@ -799,7 +790,16 @@
   "https://es.beincrypto.com/benjamin-cowen-bitcoin-prueba-cuantica/",
   "https://es.beincrypto.com/micron-resultados-impulsan-o-hunden-accion/",
   "https://es.beincrypto.com/investigacion-ia-avance-cifrado-bitcoin/",
-  "https://news.bit2me.com/estados-eeuu-demandan-cftc-mercados-prediccion/"
+  "https://news.bit2me.com/estados-eeuu-demandan-cftc-mercados-prediccion/",
+  "https://www.iprofesional.com/economia/472410-el-plan-ultra-ambicioso-de-caputo-para-avanzar-con-recompra-de-deuda",
+  "https://es.beincrypto.com/ubs-spacex-accion-principal-2027/",
+  "https://es.beincrypto.com/perspectivas-bitcoin-2027-miedo-cuantico-expertos/",
+  "https://es.beincrypto.com/a16z-grandes-ideas-2027-agentes-ia/",
+  "https://es.beincrypto.com/cotizacion-en-upbit-impulsa-rally-de-altcoins-auge-de-notcoin/",
+  "https://es.beincrypto.com/subida-tipos-interes-bce-eur-usd/",
+  "https://es.beincrypto.com/retiros-de-ballenas-xrp-en-binance-al-mas-bajo-desde-2020/",
+  "https://es.beincrypto.com/clasificacion-nominas-stablecoin-circle-usdc/",
+  "https://news.bit2me.com/ethereum-riesgo-migrar-wallets-cuanticas-seguridad/"
  ],
  "inicializado": true,
  "resumen": {
@@ -813,12 +813,21 @@
    "El argumento de Benjamin Cowen sobre Bitcoin sin CEO enfrenta una prueba de 1.1 millones de BTC",
    "Acción de Micron sube 8% por acuerdo con Apple, pero ¿los resultados impulsarán el rally o lo hundirán?",
    "Nueva investigación de IA pone en duda el cifrado de Bitcoin, pero expertos no ven amenaza",
-   "Mercados de predicción: 24 estados demandan a la CFTC"
+   "Mercados de predicción: 24 estados demandan a la CFTC",
+   "¿Por qué UBS es alcista con las acciones de SpaceX tras una caída del 35%?",
+   "Los temores cuánticos sacudieron a Bitcoin en diciembre. Expertos opinan sobre lo que depara 2027",
+   "a16z predice que los agentes de IA trabajarán, gastarán y harán hacks en 2027",
+   "3 altcoins suben con fuerza tras su listado en Upbit y una se dispara un 140%",
+   "El BCE subirá las tasas al 2.75% en la tercera alza mientras el euro se debilita",
+   "Ballenas de XRP retroceden a niveles de 2020 en Binance. ¿Quién queda para comprar?",
+   "Circle lidera las stablecoins pero queda atrás frente a sus rivales en donde USDC realmente se está utilizando",
+   "Ethereum: el riesgo de pasar a wallets cuánticas hoy"
   ]
  },
- "precios_enviado": "2026-12-16",
+ "precios_enviado": "2026-12-17",
  "sponsor_enviado": "2026-12-16-13",
  "resumen_enviado": "2026-12-16",
  "earn2trade_enviado": "2026-12-08",
- "bybit_articulo_enviado": "2026-12-07"
+ "bybit_articulo_enviado": "2026-12-07",
+ "ultima_publicacion": "2026-12-17T09:20:43.246266-03:00"
 }
