@@ -1,14 +1,5 @@
 {
  "vistos": [
-  "https://news.bit2me.com/bitcoin-computacion-cuantica-minas-disuasorias-cory-fields/",
-  "https://news.bit2me.com/strategy-compra-1036-bitcoin-tesoreria-850000-btc/",
-  "https://news.bit2me.com/i1695-anchor-k7m2/",
-  "https://news.bit2me.com/i1693-videodur-shared-7f3a1/",
-  "https://www.iprofesional.com/autos/468732-autos-electricos-chinos-por-que-eeuu-teme-que-puedan-espiar",
-  "https://www.iprofesional.com/economia/468734-plan-para-cortar-tasas-a-lo-caputo-divide-a-brasil",
-  "https://www.iprofesional.com/finanzas/468730-que-inversion-conviene-antes-de-las-elecciones-2027-dolar-plazo-fijo-o-uva",
-  "https://www.iprofesional.com/finanzas/468677-demanda-de-cobertura-cambiaria-por-las-elecciones-se-despierta-y-empieza-a-meter-presion",
-  "https://es.beincrypto.com/?p=548709",
   "https://es.beincrypto.com/?p=548705",
   "https://news.bit2me.com/cripto-planes-401k-casa-blanca-revision-laboral/",
   "https://news.bit2me.com/ethereum-frena-glamsterdam-hoodi-riesgos-contratos/",
@@ -799,18 +790,30 @@
   "https://es.beincrypto.com/sp-500-fondo-krinsky-objetivo-6600/",
   "https://es.beincrypto.com/acciones-bancarias-mercado-bajista-curva-de-rendimiento/",
   "https://es.beincrypto.com/prohibiciones-de-cuentas-de-anthropic-claude/",
-  "https://es.beincrypto.com/lecturas-historicas-de-bitcoin-nvidia-precedente-2008/"
+  "https://es.beincrypto.com/lecturas-historicas-de-bitcoin-nvidia-precedente-2008/",
+  "https://es.beincrypto.com/capitulacion-bitcoin-problema-inflacion-cowen/",
+  "https://es.beincrypto.com/migracion-cuantica-bitcoin-30-mil-millones/",
+  "https://es.beincrypto.com/billeteras-bitcoin-nuevas-caen-baja-demanda/",
+  "https://es.beincrypto.com/las-acciones-de-chips-oscilan-bofa-ve-riesgo-a-la-baja/",
+  "https://es.beincrypto.com/zcash-nu8-actualizacion-cuantica-en-vivo/",
+  "https://es.beincrypto.com/benjamin-cowen-bitcoin-prueba-cuantica/",
+  "https://es.beincrypto.com/micron-resultados-impulsan-o-hunden-accion/",
+  "https://es.beincrypto.com/investigacion-ia-avance-cifrado-bitcoin/",
+  "https://news.bit2me.com/estados-eeuu-demandan-cftc-mercados-prediccion/"
  ],
  "inicializado": true,
  "resumen": {
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-17",
   "titulos": [
-   "cobrar por Skrill no significa que puedas dejar tus ingresos sin declarar 👀",
-   "Vuelven los problemas de seguridad en Bybit tras una filtración en el procesador de tarjetas que expuso datos de usuarios",
-   "Krinsky de BTIG dice que aún no hay un piso para el S&P 500 y apunta a 6.600",
-   "Las acciones bancarias ponen fin a una racha récord de 12 días a la baja, pero el mercado bajista continúa",
-   "Anthropic enfrenta críticas mientras usuarios de Claude reportan bloqueos repentinos: ¿qué está pasando?",
-   "Bitcoin y Nvidia registran cifras históricas, con solo un precedente que los inversores recuerdan"
+   "Esta capitulación de Bitcoin tiene un problema de inflación que en 2018 no existía, dice Cowen",
+   "30 mil millones de dólares en Bitcoin se mueven mientras el cripto acelera preparativos post-cuánticos",
+   "¿Es real la nueva demanda de Bitcoin? Una advertencia está en los datos",
+   "¿Las acciones de chips están cerca de un suelo? Bank of America enumera 3 cosas que deben suceder",
+   "La actualización cuántica NU8 de Zcash ya está activa. ¿Qué hará?",
+   "El argumento de Benjamin Cowen sobre Bitcoin sin CEO enfrenta una prueba de 1.1 millones de BTC",
+   "Acción de Micron sube 8% por acuerdo con Apple, pero ¿los resultados impulsarán el rally o lo hundirán?",
+   "Nueva investigación de IA pone en duda el cifrado de Bitcoin, pero expertos no ven amenaza",
+   "Mercados de predicción: 24 estados demandan a la CFTC"
   ]
  },
  "precios_enviado": "2026-12-16",
