@@ -55,14 +55,20 @@ PREFIJO_PROPIO = "Cripto Contador"
 
 ZONA = ZoneInfo("America/Argentina/Buenos_Aires")
 
-# Horario de silencio: entre estas horas SI se publica, pero sin sonido ni
-# aviso en el telefono de los suscriptores (Telegram lo entrega callado).
-# Antes directamente no se publicaba, pero como GitHub atrasa las rondas y a
-# veces la unica del dia cae de madrugada, se perdian todas las noticias.
+# Horario de silencio: de madrugada las noticias NO se publican, quedan en
+# cola y salen en la primera ronda de la manana. Asi no aparecen mensajes
+# con sello de las 5 de la manana en el canal.
 SILENCIO_DESDE = 0         # 00:00
 SILENCIO_HASTA = 8         # 08:00
 
-# Se activa solo durante esas horas. No se toca a mano.
+# Red de seguridad: si el canal lleva mas de estas horas sin publicar nada,
+# una ronda nocturna si publica, pero callada (sin aviso en el telefono).
+# Existe porque GitHub a veces pasa dias sin disparar ninguna ronda diurna, y
+# sin esto el canal se queda mudo una semana entera sin que nadie se entere.
+# Una noche normal nunca llega a este numero, asi que no se activa.
+HORAS_PARA_ROMPER_EL_SILENCIO = 20
+
+# Se activa solo cuando se publica de madrugada. No se toca a mano.
 MODO_SILENCIOSO = False
 
 HORA_PRECIOS = 9           # mensaje con cotizaciones (None para desactivar)
@@ -192,6 +198,21 @@ def en_silencio(ahora: datetime) -> bool:
     if SILENCIO_DESDE < SILENCIO_HASTA:
         return SILENCIO_DESDE <= ahora.hour < SILENCIO_HASTA
     return ahora.hour >= SILENCIO_DESDE or ahora.hour < SILENCIO_HASTA
+
+
+def horas_desde_ultima_publicacion(estado: dict, ahora: datetime):
+    """Horas transcurridas desde la ultima noticia publicada.
+    Devuelve None si no hay registro (bot nuevo o historial viejo)."""
+    marca = estado.get("ultima_publicacion")
+    if not marca:
+        return None
+    try:
+        momento = datetime.fromisoformat(marca)
+    except ValueError:
+        return None
+    if momento.tzinfo is None:
+        momento = momento.replace(tzinfo=ZONA)
+    return (ahora - momento).total_seconds() / 3600
 
 
 def guardar_estado(estado: dict) -> None:
@@ -397,10 +418,23 @@ def main() -> int:
     ahora = datetime.now(ZONA)
     estado = cargar_estado()
 
-    # De madrugada se publica igual, pero sin despertar a nadie.
-    MODO_SILENCIOSO = en_silencio(ahora)
-    if MODO_SILENCIOSO:
-        print(f"Ronda nocturna ({ahora:%H:%M}): se publica sin notificacion.")
+    # De madrugada, por regla general, las noticias esperan a la manana.
+    # La excepcion es que el canal lleve demasiadas horas mudo: ahi se publica
+    # igual, pero callado, para que una falla de GitHub no lo deje en silencio
+    # varios dias.
+    noche = en_silencio(ahora)
+    MODO_SILENCIOSO = noche
+    esperar_a_la_manana = False
+    if noche:
+        horas = horas_desde_ultima_publicacion(estado, ahora)
+        if horas is not None and horas < HORAS_PARA_ROMPER_EL_SILENCIO:
+            esperar_a_la_manana = True
+            print(f"Ronda nocturna ({ahora:%H:%M}): las noticias quedan en cola "
+                  f"(hace {horas:.1f}h que se publico).")
+        else:
+            detalle = "nunca" if horas is None else f"hace {horas:.1f}h"
+            print(f"Ronda nocturna ({ahora:%H:%M}): se publica sin notificacion "
+                  f"porque el canal lleva demasiado mudo (ultima vez: {detalle}).")
 
     # Modo "solo propios": revisa unicamente el blog y YouTube, sin mensajes fijos.
     solo_propios = os.environ.get("SOLO_PROPIOS") == "1"
@@ -418,6 +452,10 @@ def main() -> int:
         enviar_sponsor(estado, ahora)
         enviar_bybit_articulo(estado, ahora)
         enviar_earn2trade(estado, ahora)
+
+    if esperar_a_la_manana:
+        guardar_estado(estado)
+        return 0
 
     vistos = set(estado["vistos"])
     primera_vez = not estado["inicializado"]
@@ -472,6 +510,7 @@ def main() -> int:
             enviadas += 1
             estado["vistos"].append(clave)
             anotar_en_resumen(estado, titulo)
+            estado["ultima_publicacion"] = ahora.isoformat()
             print(f"  -> {titulo[:70]}")
         time.sleep(SEGUNDOS_ENTRE_MENSAJES)
 
