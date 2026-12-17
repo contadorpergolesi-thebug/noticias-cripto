@@ -1,10 +1,5 @@
 {
  "vistos": [
-  "https://es.beincrypto.com/?p=548610",
-  "https://es.beincrypto.com/?p=548603",
-  "https://es.beincrypto.com/?p=548588",
-  "https://es.beincrypto.com/?p=548559",
-  "https://news.bit2me.com/circle-supera-estimaciones-usdc-tercer-trimestre/",
   "https://news.bit2me.com/bitcoin-computacion-cuantica-minas-disuasorias-cory-fields/",
   "https://news.bit2me.com/strategy-compra-1036-bitcoin-tesoreria-850000-btc/",
   "https://news.bit2me.com/i1695-anchor-k7m2/",
@@ -799,19 +794,28 @@
   "https://news.bit2me.com/?p=69425",
   "https://www.iprofesional.com/finanzas/472268-bitcoin-descubren-410000-claves-privadas-vulnerables-al-robo",
   "yt:video:aHioyBYFsEY",
-  "https://es.beincrypto.com/filtracion-de-datos-de-la-tarjeta-bybit-thredd/"
+  "https://es.beincrypto.com/filtracion-de-datos-de-la-tarjeta-bybit-thredd/",
+  "https://www.iprofesional.com/finanzas/472323-el-riesgo-pais-cayo-fuerte-y-perforo-los-900-puntos-tras-anuncio-de-eeuu-sobre-el-swap",
+  "https://es.beincrypto.com/sp-500-fondo-krinsky-objetivo-6600/",
+  "https://es.beincrypto.com/acciones-bancarias-mercado-bajista-curva-de-rendimiento/",
+  "https://es.beincrypto.com/prohibiciones-de-cuentas-de-anthropic-claude/",
+  "https://es.beincrypto.com/lecturas-historicas-de-bitcoin-nvidia-precedente-2008/"
  ],
  "inicializado": true,
  "resumen": {
   "fecha": "2026-12-16",
   "titulos": [
    "cobrar por Skrill no significa que puedas dejar tus ingresos sin declarar 👀",
-   "Vuelven los problemas de seguridad en Bybit tras una filtración en el procesador de tarjetas que expuso datos de usuarios"
+   "Vuelven los problemas de seguridad en Bybit tras una filtración en el procesador de tarjetas que expuso datos de usuarios",
+   "Krinsky de BTIG dice que aún no hay un piso para el S&P 500 y apunta a 6.600",
+   "Las acciones bancarias ponen fin a una racha récord de 12 días a la baja, pero el mercado bajista continúa",
+   "Anthropic enfrenta críticas mientras usuarios de Claude reportan bloqueos repentinos: ¿qué está pasando?",
+   "Bitcoin y Nvidia registran cifras históricas, con solo un precedente que los inversores recuerdan"
   ]
  },
  "precios_enviado": "2026-12-16",
  "sponsor_enviado": "2026-12-16-13",
- "resumen_enviado": "2026-12-08",
+ "resumen_enviado": "2026-12-16",
  "earn2trade_enviado": "2026-12-08",
  "bybit_articulo_enviado": "2026-12-07"
 }
