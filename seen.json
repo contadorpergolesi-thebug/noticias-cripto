@@ -1,10 +1,5 @@
 {
  "vistos": [
-  "https://www.iprofesional.com/finanzas/469136-burbuja-de-inteligencia-artificial-preocupa-a-inversores-y-puso-en-alerta-a-wall-street",
-  "https://www.iprofesional.com/finanzas/468998-plazo-fijo-que-bancos-pagan-mas-a-no-clientes-y-cuanto-ganas-con-1-millon",
-  "https://www.iprofesional.com/finanzas/469083-bonos-en-dolares-prometen-rentabilidad-de-mas-del-40-por-ciento-medidos-en-pesos",
-  "yt:video:fD5AmIMBTKc",
-  "yt:video:oS12egwsAlY",
   "https://es.beincrypto.com/?p=549230",
   "https://es.beincrypto.com/?p=549211",
   "https://es.beincrypto.com/?p=548881",
@@ -799,7 +794,12 @@
   "https://es.beincrypto.com/txflow-defillama-ethglobal-pila-de-confianza-finanzas-onchain/",
   "https://es.beincrypto.com/registro-opciones-vencimiento-31-diciembre-riesgo/",
   "https://es.beincrypto.com/como-influencer-cripto-perdio-107-bitcoins/",
-  "https://news.bit2me.com/tokenizacion-etf-blackrock-llega-base/"
+  "https://news.bit2me.com/tokenizacion-etf-blackrock-llega-base/",
+  "https://www.iprofesional.com/economia/472679-el-riesgo-pais-en-baja-como-se-calcula-y-cual-es-el-impacto-en-la-economia-argentina",
+  "https://www.iprofesional.com/finanzas/472669-banco-proyecta-que-la-mineria-puede-llegar-a-aportar-34000-dolares-millones-al-ano-para-2036",
+  "https://www.iprofesional.com/finanzas/472675-javier-milei-festejo-en-las-redes-sociales-la-nueva-caida-del-riesgo-pais",
+  "https://es.beincrypto.com/maximo-historico-de-las-acciones-de-anthropic-nasdaq-100/",
+  "https://news.bit2me.com/google-cloud-cierra-nodos-blockchain-impulso-institucional/"
  ],
  "inicializado": true,
  "resumen": {
@@ -826,13 +826,15 @@
    "¿Velocidad o transparencia? TxFlow, DefiLlama y ETHGlobal sobre la Trust Stack de las finanzas on-chain",
    "Expiran opciones por un récord de 7.6 billones de dólares y se oculta una gran prueba para el S&P 500 justo después de Navidad",
    "Cómo un criptoinfluencer dice que perdió 107 Bitcoin",
-   "Tokenización de ETF de BlackRock llega a Base"
+   "Tokenización de ETF de BlackRock llega a Base",
+   "Anthropic alcanza máximo histórico mientras Wall Street cae, horas antes de una compra en el índice de 18.7 mil millones de dólares",
+   "Google Cloud cierra sus nodos blockchain para banca"
   ]
  },
  "precios_enviado": "2026-12-18",
  "sponsor_enviado": "2026-12-18-13",
  "resumen_enviado": "2026-12-17",
- "earn2trade_enviado": "2026-12-08",
+ "earn2trade_enviado": "2026-12-18",
  "bybit_articulo_enviado": "2026-12-17",
- "ultima_publicacion": "2026-12-18T14:45:05.563311-03:00"
+ "ultima_publicacion": "2026-12-18T17:12:37.197837-03:00"
 }
