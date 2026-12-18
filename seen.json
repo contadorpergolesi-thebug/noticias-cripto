@@ -1,17 +1,5 @@
 {
  "vistos": [
-  "https://es.beincrypto.com/?p=549037",
-  "https://es.beincrypto.com/?p=549105",
-  "https://es.beincrypto.com/?p=549101",
-  "https://es.beincrypto.com/?p=549059",
-  "https://www.iprofesional.com/finanzas/469113-gobierno-javier-milei-lanza-otro-canje-para-aliviar-vencimiento-de-casi-30-billones-de-pesos-en-noviembre-2026",
-  "https://www.iprofesional.com/finanzas/468763-que-pasara-con-las-acciones-de-6-gigantes-tras-cisne-negro-para-la-ia",
-  "https://www.iprofesional.com/finanzas/469107-ya-se-puede-invertir-en-seis-nuevos-cedears-de-etf-vinculados-al-agro-mineria-e-industria",
-  "https://www.iprofesional.com/actualidad/469063-restaurantes-a-puertas-cerradas-que-ofrecen-cuanto-cuestan-y-los-elegidos-por-michelin",
-  "https://es.beincrypto.com/vuelos-eeuu-cancelados-fallo-riesgo-mercado-bolsa/",
-  "https://es.beincrypto.com/?p=549161",
-  "https://news.bit2me.com/?p=67503",
-  "https://www.iprofesional.com/finanzas/469101-el-bcra-dio-de-baja-la-billetera-virtual-de-sur-finanzas-la-financiera-vinculada-a-tapia",
   "https://www.iprofesional.com/finanzas/469136-burbuja-de-inteligencia-artificial-preocupa-a-inversores-y-puso-en-alerta-a-wall-street",
   "https://www.iprofesional.com/finanzas/468998-plazo-fijo-que-bancos-pagan-mas-a-no-clientes-y-cuanto-ganas-con-1-millon",
   "https://www.iprofesional.com/finanzas/469083-bonos-en-dolares-prometen-rentabilidad-de-mas-del-40-por-ciento-medidos-en-pesos",
@@ -799,7 +787,19 @@
   "https://es.beincrypto.com/bonos-bitcoin-intercambian-lugares-clasificacion-timmer/",
   "https://news.bit2me.com/paises-bajos-gravara-ganancias-no-realizadas-cripto-2029/",
   "https://news.bit2me.com/zksync-aprueba-gobernanza-optimista-mejoras-protocolo/",
-  "https://news.bit2me.com/banco-inglaterra-reglas-stablecoins-sistemicas/"
+  "https://news.bit2me.com/banco-inglaterra-reglas-stablecoins-sistemicas/",
+  "https://www.iprofesional.com/finanzas/472407-plazo-fijo-uva-vs-tradicional-cual-sera-mejor-negocio",
+  "https://www.iprofesional.com/finanzas/472652-como-cotizan-hoy-18-de-diciembre-el-merval-adrs-bonos-y-riesgo-pais",
+  "https://www.iprofesional.com/finanzas/472667-dolar-hoy-cotizacion-del-blue-oficial-mep-y-ccl-este-18-de-diciembre",
+  "https://www.iprofesional.com/economia/472576-dos-gigantes-de-wall-street-revelan-que-puede-salvar-a-milei-en-2027",
+  "yt:video:F3bNEo4DB-Y",
+  "https://es.beincrypto.com/por-que-el-precio-inicial-de-initia-ha-subido/",
+  "https://es.beincrypto.com/filtracion-de-datos-de-coinbase-registros-de-identidad-de-clientes/",
+  "https://es.beincrypto.com/tasas-de-financiacion-caen-q4-rendimiento-defi-pendle/",
+  "https://es.beincrypto.com/txflow-defillama-ethglobal-pila-de-confianza-finanzas-onchain/",
+  "https://es.beincrypto.com/registro-opciones-vencimiento-31-diciembre-riesgo/",
+  "https://es.beincrypto.com/como-influencer-cripto-perdio-107-bitcoins/",
+  "https://news.bit2me.com/tokenizacion-etf-blackrock-llega-base/"
  ],
  "inicializado": true,
  "resumen": {
@@ -818,13 +818,21 @@
    "Timmer de Fidelity dice que Bitcoin y los bonos han intercambiado lugares en los rendimientos de tres meses",
    "Países Bajos gravará ganancias no realizadas en cripto",
    "ZKsync aprueba la gobernanza optimista para sus mejoras",
-   "Banco de Inglaterra fija reglas para stablecoins sistémicas"
+   "Banco de Inglaterra fija reglas para stablecoins sistémicas",
+   "Fiscalización ARCA a Creadores de contenido de OnlyFans",
+   "¿Por qué subió el precio de Initia (INIT) esta semana? Mira el mercado de futuros",
+   "Coinbase sufre otra filtración de datos",
+   "Las tasas de financiación cayeron 75 % en el cuarto trimestre. Esto es lo que aún pagaba on-chain",
+   "¿Velocidad o transparencia? TxFlow, DefiLlama y ETHGlobal sobre la Trust Stack de las finanzas on-chain",
+   "Expiran opciones por un récord de 7.6 billones de dólares y se oculta una gran prueba para el S&P 500 justo después de Navidad",
+   "Cómo un criptoinfluencer dice que perdió 107 Bitcoin",
+   "Tokenización de ETF de BlackRock llega a Base"
   ]
  },
  "precios_enviado": "2026-12-18",
- "sponsor_enviado": "2026-12-16-13",
+ "sponsor_enviado": "2026-12-18-13",
  "resumen_enviado": "2026-12-17",
  "earn2trade_enviado": "2026-12-08",
  "bybit_articulo_enviado": "2026-12-17",
- "ultima_publicacion": "2026-12-18T11:32:11.330417-03:00"
+ "ultima_publicacion": "2026-12-18T14:45:05.563311-03:00"
 }
