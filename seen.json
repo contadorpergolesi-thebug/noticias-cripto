@@ -1,8 +1,5 @@
 {
  "vistos": [
-  "https://www.iprofesional.com/finanzas/468996-morgan-stanley-recomienda-dos-acciones-argentinas-con-potencial-mayor-al-80-por-ciento",
-  "https://www.iprofesional.com/finanzas/468846-cuanto-se-gana-con-plazo-fijo-banco-provincia-con-2-millones-de-pesos",
-  "https://www.iprofesional.com/finanzas/468993-dos-amigos-pasaron-la-gorra-y-levantaron-us34-m-la-increible-historia-de-cocos-capital",
   "https://www.iprofesional.com/finanzas/468868-en-que-acciones-y-bonos-invertir-en-noviembre-en-medio-de-la-volatilidad-local-y-global",
   "https://www.iprofesional.com/finanzas/468865-vacaciones-2027-cuanto-cuesta-comer-comprar-y-salir-en-argentina-y-brasil",
   "https://www.iprofesional.com/finanzas/468966-plazo-fijo-sucumbe-ante-inflacion-y-la-city-avisa-si-resurge-el-negocio",
@@ -799,7 +796,10 @@
   "https://es.beincrypto.com/binance-actualizaciones-poscuanticas-80-completadas/",
   "https://news.bit2me.com/?p=69642",
   "https://news.bit2me.com/euroclear-banque-de-france-deuda-tokenizada/",
-  "https://www.iprofesional.com/finanzas/472563-dolar-blue-perdio-contra-inflacion-en-10-de-los-ultimos-11-veranos-que-pasara-ahora"
+  "https://www.iprofesional.com/finanzas/472563-dolar-blue-perdio-contra-inflacion-en-10-de-los-ultimos-11-veranos-que-pasara-ahora",
+  "https://www.iprofesional.com/economia/472579-el-bcra-suspendio-al-banco-masventas-por-30-dias-y-galicia-absorbera-sus-depositos",
+  "https://www.iprofesional.com/finanzas/472558-el-bcra-supero-la-meta-maxima-anual-de-compras-y-reservas-anotaron-nuevo-record-desde-2019",
+  "https://es.beincrypto.com/departamento-de-estado-de-eeuu-sistemas-fuera-de-linea-incidente-de-seguridad/"
  ],
  "inicializado": true,
  "resumen": {
@@ -842,13 +842,14 @@
    "La Ethereum Foundation detiene un ataque «más devastador» contra las matemáticas detrás de Bitcoin",
    "La actualización poscuántica de Binance está completada en un 80%, con un comodín estadounidense",
    "Resumen cripto del 17 de diciembre: jornada en verde, Ethena +17 %",
-   "Tokenización de deuda: Euroclear y Banque de France"
+   "Tokenización de deuda: Euroclear y Banque de France",
+   "El Departamento de Estado de Estados Unidos desconecta sistemas tras posible brecha, semanas después de hack a plataforma de pagos"
   ]
  },
  "precios_enviado": "2026-12-17",
  "sponsor_enviado": "2026-12-16-13",
- "resumen_enviado": "2026-12-16",
+ "resumen_enviado": "2026-12-17",
  "earn2trade_enviado": "2026-12-08",
  "bybit_articulo_enviado": "2026-12-17",
- "ultima_publicacion": "2026-12-17T19:13:40.614249-03:00"
+ "ultima_publicacion": "2026-12-17T22:33:21.962672-03:00"
 }
