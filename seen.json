@@ -1,7 +1,5 @@
 {
  "vistos": [
-  "https://www.iprofesional.com/finanzas/469261-bcra-multo-a-una-casa-de-cambios-por-realizar-maniobras-con-el-dolar-blue-durante-el-cepo",
-  "https://www.iprofesional.com/finanzas/469000-2-acciones-argentinas-que-podrian-subir-mas-de-100-segun-broker",
   "https://www.iprofesional.com/finanzas/468718-ubs-preve-nuevas-subas-de-tasas-de-la-fed-y-avisa-cuando-llegaran",
   "https://www.iprofesional.com/finanzas/469231-credito-bancario-alerta-retiro-bancos-privados-avance-nacion-noviembre-2026",
   "https://www.iprofesional.com/economia/468857-se-dispara-el-costo-para-sacar-dolares-del-pais-y-el-mercado-dice-por-que",
@@ -799,7 +797,9 @@
   "https://es.beincrypto.com/exposicion-cuantica-de-bitcoin-registra-migracion-por-debajo-de-30/",
   "https://es.beincrypto.com/patron-ciclo-bitcoin-rally-alivio-navidad/",
   "https://news.bit2me.com/bce-sube-tipos-banco-inglaterra-bitcoin/",
-  "https://news.bit2me.com/ethereum-lidera-seguridad-defi-sp-global/"
+  "https://news.bit2me.com/ethereum-lidera-seguridad-defi-sp-global/",
+  "https://es.beincrypto.com/perspectivas-del-oro-2027-robin-brooks/",
+  "https://news.bit2me.com/ethereum-debate-soporte-cuantico-firmas-postcuanticas/"
  ],
  "inicializado": true,
  "resumen": {
@@ -808,13 +808,15 @@
    "Bitcoin registra la mayor migración cuántica, exposición cae por debajo del 30%",
    "Bitcoin está mostrando una señal poco común que antecedió a un rally navideño del 26%",
    "BCE eleva tipos al 2,75% y BoE mantiene el 4%",
-   "Ethereum lidera en seguridad DeFi según S&P Global Ratings"
+   "Ethereum lidera en seguridad DeFi según S&P Global Ratings",
+   "Los expertos no son optimistas sobre el precio del oro en 2027. Aquí te explicamos por qué",
+   "Ethereum debate su soporte cuántico ante peticiones de firmas"
   ]
  },
  "precios_enviado": "2026-12-20",
- "sponsor_enviado": "2026-12-19-13",
+ "sponsor_enviado": "2026-12-20-13",
  "resumen_enviado": "2026-12-19",
  "earn2trade_enviado": "2026-12-18",
  "bybit_articulo_enviado": "2026-12-17",
- "ultima_publicacion": "2026-12-20T09:11:19.654662-03:00"
+ "ultima_publicacion": "2026-12-20T14:23:19.227212-03:00"
 }
