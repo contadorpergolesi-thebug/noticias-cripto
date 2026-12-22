@@ -1,8 +1,5 @@
 {
  "vistos": [
-  "https://es.beincrypto.com/?p=549808",
-  "https://es.beincrypto.com/?p=549784",
-  "https://news.bit2me.com/?p=68091",
   "https://news.bit2me.com/goldman-sachs-citi-stablecoin-project-faro/",
   "https://news.bit2me.com/lnbits-actualizacion-seguridad-vulnerabilidad-lightning/",
   "https://www.iprofesional.com/finanzas/469661-el-riesgo-pais-supero-los-1000-puntos-y-pone-en-jaque-a-los-bonos-argentinos",
@@ -799,7 +796,10 @@
   "https://es.beincrypto.com/carteras-xrp-registro-maximo-caida-precio/",
   "https://news.bit2me.com/bitcoin-recupera-45000-dolares-rally-tecnologico/",
   "https://www.iprofesional.com/finanzas/473061-el-riesgo-pais-rebota-sube-por-primera-vez-en-una-semana-y-se-acerca-a-los-800-puntos",
-  "https://news.bit2me.com/?p=69740"
+  "https://news.bit2me.com/?p=69740",
+  "https://www.iprofesional.com/finanzas/473006-el-cedear-poco-conocido-que-se-puede-convertir-en-el-proximo-nvidia",
+  "https://es.beincrypto.com/sp-500-racha-de-cuatro-meses-perdidos/",
+  "https://es.beincrypto.com/zcash-criptografia-antropica-zec-rally/"
  ],
  "inicializado": true,
  "resumen": {
@@ -826,7 +826,9 @@
    "Cómo fondear NinjaTrader desde Argentina en 2026: bancos, transferencias y alternativas sin viajar a Estados Unidos",
    "Las wallets de XRP alcanzan un máximo histórico. Entonces, ¿por qué el precio está 60% abajo?",
    "Bitcoin recupera los 45.000 dólares tras el rally tecnológico",
-   "Resumen cripto del 22 de diciembre: mercado mixto, Near Protocol -4 %"
+   "Resumen cripto del 22 de diciembre: mercado mixto, Near Protocol -4 %",
+   "El S&P 500 enfrenta su peor racha de pérdidas en 85 años",
+   "El precio de Zcash sube 17% después de que Anthropic elogia su diseño criptográfico"
   ]
  },
  "precios_enviado": "2026-12-22",
@@ -834,5 +836,5 @@
  "resumen_enviado": "2026-12-21",
  "earn2trade_enviado": "2026-12-22",
  "bybit_articulo_enviado": "2026-12-21",
- "ultima_publicacion": "2026-12-22T17:10:55.339811-03:00"
+ "ultima_publicacion": "2026-12-22T19:10:55.762457-03:00"
 }
