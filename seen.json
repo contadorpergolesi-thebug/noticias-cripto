@@ -1,7 +1,5 @@
 {
  "vistos": [
-  "https://www.iprofesional.com/finanzas/469678-el-dolar-minorista-marco-nuevo-record-llego-a-1600-y-financieros-saltaron-mas-de-50",
-  "https://www.iprofesional.com/economia/469694-bajan-chances-de-milei-e-inversores-exigen-super-tasa-por-bonos",
   "https://www.iprofesional.com/finanzas/469703-en-los-bancos-el-dolar-siguio-subiendo-post-cierre-del-mercado-y-se-llego-a-pedir-1615",
   "https://www.iprofesional.com/finanzas/469581-crece-uso-de-billeteras-digitales-entre-adolescentes-pero-cae-su-capacidad-de-ahorro",
   "https://es.beincrypto.com/?p=549983",
@@ -799,7 +797,9 @@
   "https://news.bit2me.com/japon-megabancos-licencias-trading-stablecoins/",
   "https://news.bit2me.com/sec-excluye-prestamos-defi-registro-valores/",
   "https://es.beincrypto.com/standard-chartered-principales-5-bancos-cripto-recortes-empleo/",
-  "https://news.bit2me.com/?p=69770"
+  "https://news.bit2me.com/?p=69770",
+  "https://www.iprofesional.com/finanzas/473227-el-veredicto-de-la-city-sobre-el-muro-de-dolares-de-milei-para-frenar-corrida",
+  "https://es.beincrypto.com/shiba-inu-shib-pago-sin-gas-x402/"
  ],
  "inicializado": true,
  "resumen": {
@@ -826,7 +826,8 @@
    "Japón: megabancos tramitan licencias para stablecoins",
    "SEC excluye ciertos préstamos DeFi del registro oficial",
    "Standard Chartered se acerca al top 5 de bancos cripto en medio de recorte de 7.000 puestos de trabajo",
-   "Resumen cripto del 23 de diciembre: jornada en verde, Near Protocol +7 %"
+   "Resumen cripto del 23 de diciembre: jornada en verde, Near Protocol +7 %",
+   "Shiba Inu completa el primer pago sin comisiones de gas por 402 dólares en la red Shibarium"
   ]
  },
  "precios_enviado": "2026-12-23",
@@ -834,5 +835,5 @@
  "resumen_enviado": "2026-12-22",
  "earn2trade_enviado": "2026-12-22",
  "bybit_articulo_enviado": "2026-12-21",
- "ultima_publicacion": "2026-12-23T17:11:00.050742-03:00"
+ "ultima_publicacion": "2026-12-23T19:11:23.405231-03:00"
 }
