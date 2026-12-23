@@ -1,6 +1,5 @@
 {
  "vistos": [
-  "https://www.iprofesional.com/finanzas/469661-el-riesgo-pais-supero-los-1000-puntos-y-pone-en-jaque-a-los-bonos-argentinos",
   "https://www.iprofesional.com/finanzas/469685-riesgo-pais-contagia-al-dolar-futuro-precio-mas-alto-que-preve-la-city",
   "https://www.iprofesional.com/finanzas/469635-se-desploman-los-principales-indices-de-wall-street-y-anthropic-cae-cerca-del-10",
   "https://www.iprofesional.com/finanzas/469678-dolar-hoy-el-oficial-se-acerca-a-1600-y-la-brecha-supera-el-11",
@@ -799,7 +798,8 @@
   "https://es.beincrypto.com/sp-500-racha-de-cuatro-meses-perdidos/",
   "https://es.beincrypto.com/zcash-criptografia-antropica-zec-rally/",
   "https://www.iprofesional.com/finanzas/473097-caputo-juega-su-partido-para-contener-al-dolar-y-cerrar-2026-sin-sobresaltos",
-  "https://es.beincrypto.com/informe-seguridad-agente-ia-desviada-anthropic/"
+  "https://es.beincrypto.com/informe-seguridad-agente-ia-desviada-anthropic/",
+  "https://es.beincrypto.com/repunte-bitcoin-recuperacion-corta-50000/"
  ],
  "inicializado": true,
  "resumen": {
@@ -829,7 +829,8 @@
    "Resumen cripto del 22 de diciembre: mercado mixto, Near Protocol -4 %",
    "El S&P 500 enfrenta su peor racha de pérdidas en 85 años",
    "El precio de Zcash sube 17% después de que Anthropic elogia su diseño criptográfico",
-   "Anthropic podría no ser capaz de detener a su propia IA si se descontrola"
+   "Anthropic podría no ser capaz de detener a su propia IA si se descontrola",
+   "El precio de Bitcoin sube 10% tras una ola de liquidaciones cripto de 600 millones de dólares"
   ]
  },
  "precios_enviado": "2026-12-22",
@@ -837,5 +838,5 @@
  "resumen_enviado": "2026-12-22",
  "earn2trade_enviado": "2026-12-22",
  "bybit_articulo_enviado": "2026-12-21",
- "ultima_publicacion": "2026-12-22T20:58:25.797248-03:00"
+ "ultima_publicacion": "2026-12-22T21:32:49.857764-03:00"
 }
