@@ -1,6 +1,5 @@
 {
  "vistos": [
-  "https://news.bit2me.com/space-and-time-lanza-verificacion-datos-ia/",
   "https://www.iprofesional.com/finanzas/469686-el-guru-de-la-city-avisa-que-bonos-seran-un-gran-negocio-sus-fundamentos",
   "https://www.iprofesional.com/finanzas/469711-allanaron-dos-bancos-en-busca-de-informacion-sobre-las-operaciones-de-ariel-vallejo",
   "https://www.iprofesional.com/finanzas/469678-el-dolar-minorista-marco-nuevo-record-llego-a-1600-y-financieros-saltaron-mas-de-50",
@@ -799,7 +798,8 @@
   "https://es.beincrypto.com/phemex-ceo-laboratorios-ia-cripto-miedo-cuantico/",
   "https://es.beincrypto.com/precios-del-gas-europeo-trump-ataques-a-tanqueros-de-iran/",
   "https://news.bit2me.com/bitcoin-waystone-propuesta-seguridad-poscuantica/",
-  "https://news.bit2me.com/japon-megabancos-licencias-trading-stablecoins/"
+  "https://news.bit2me.com/japon-megabancos-licencias-trading-stablecoins/",
+  "https://news.bit2me.com/sec-excluye-prestamos-defi-registro-valores/"
  ],
  "inicializado": true,
  "resumen": {
@@ -823,7 +823,8 @@
    "«El “miedo como servicio”: por qué los laboratorios de IA son crípticos sobre los riesgos cripto»",
    "¿Por qué están bajando los precios del gas en Europa? Los comentarios de Trump sobre Irán son solo la mitad de la historia",
    "Bitcoin Waystone: nueva propuesta poscuántica",
-   "Japón: megabancos tramitan licencias para stablecoins"
+   "Japón: megabancos tramitan licencias para stablecoins",
+   "SEC excluye ciertos préstamos DeFi del registro oficial"
   ]
  },
  "precios_enviado": "2026-12-23",
@@ -831,5 +832,5 @@
  "resumen_enviado": "2026-12-22",
  "earn2trade_enviado": "2026-12-22",
  "bybit_articulo_enviado": "2026-12-21",
- "ultima_publicacion": "2026-12-23T15:10:58.239807-03:00"
+ "ultima_publicacion": "2026-12-23T16:20:31.286413-03:00"
 }
