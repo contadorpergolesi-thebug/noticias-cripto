@@ -1,10 +1,5 @@
 {
  "vistos": [
-  "https://es.beincrypto.com/?p=550108",
-  "https://es.beincrypto.com/?p=549654",
-  "https://news.bit2me.com/computacion-cuantica-desafio-blockchain-iosco/",
-  "https://news.bit2me.com/bitcoin-core-corrige-fallo-detectado-ia/",
-  "https://news.bit2me.com/shrincs-bitcoin-analisis-seguridad-post-cuantica/",
   "https://www.iprofesional.com/finanzas/469727-bitcoin-y-oro-se-desploman-por-que-caen-y-hasta-donde-pueden-llegar",
   "https://www.iprofesional.com/finanzas/469713-que-acciones-argentinas-quedaron-baratas-para-invertir-segun-la-city",
   "https://es.beincrypto.com/?p=549586",
@@ -799,7 +794,12 @@
   "https://es.beincrypto.com/?p=553400",
   "https://es.beincrypto.com/precio-bitcoin-ballenas-comprando-demanda-etf/",
   "https://es.beincrypto.com/robos-de-cartas-pokemon-japon-eeuu-boom-de-coleccionables/",
-  "https://news.bit2me.com/?p=69779"
+  "https://news.bit2me.com/?p=69779",
+  "https://www.iprofesional.com/finanzas/473324-las-reservas-del-bcra-cerraron-cerca-de-los-53000-millones-nuevo-record-desde-2019-dolares",
+  "https://www.iprofesional.com/finanzas/473323-arca-como-deducir-de-ganancias-la-devolucion-del-30-del-dolar-tarjeta",
+  "https://www.iprofesional.com/economia/473256-arca-se-podra-solicitar-la-devolucion-del-30-por-compras-en-el-exterior",
+  "https://www.iprofesional.com/finanzas/473317-crecieron-los-depositos-privados-en-dolares-y-superaron-los-45000-millones-dolares",
+  "https://es.beincrypto.com/rusia-dark-web-bitcoin-investigacion-480-millones/"
  ],
  "inicializado": true,
  "resumen": {
@@ -819,13 +819,14 @@
    "PopDEX Trading Cup supera los $1 mil millones en volumen de trading",
    "Grandes holders de Bitcoin están comprando de nuevo. ¿Seguirá Wall Street?",
    "Los robos de cartas Pokémon están aumentando en Estados Unidos y Japón",
-   "Resumen cripto del 24 de diciembre: jornada en verde, Pump.fun +7 %"
+   "Resumen cripto del 24 de diciembre: jornada en verde, Pump.fun +7 %",
+   "Dentro de la economía de Bitcoin en la dark web de Rusia, valorada en 480 millones de dólares"
   ]
  },
  "precios_enviado": "2026-12-24",
  "sponsor_enviado": "2026-12-23-13",
  "resumen_enviado": "2026-12-23",
  "earn2trade_enviado": "2026-12-22",
- "bybit_articulo_enviado": "2026-12-21",
- "ultima_publicacion": "2026-12-24T17:11:17.925558-03:00"
+ "bybit_articulo_enviado": "2026-12-24",
+ "ultima_publicacion": "2026-12-24T19:10:58.243991-03:00"
 }
