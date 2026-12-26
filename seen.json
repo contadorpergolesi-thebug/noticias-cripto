@@ -1,13 +1,5 @@
 {
  "vistos": [
-  "https://es.beincrypto.com/?p=550229",
-  "https://es.beincrypto.com/?p=550242",
-  "https://es.beincrypto.com/nvidia-reincorpora-jensen-huang-ceo-acciones/",
-  "https://es.beincrypto.com/caida-de-bitcoin-microstrategy-457-btc-strc/",
-  "https://news.bit2me.com/?p=68839",
-  "https://news.bit2me.com/vaneck-prescinde-gemini-custodio-etf-cripto/",
-  "https://news.bit2me.com/clarity-act-aprobacion-se-retrasa-hasta-2027/",
-  "https://news.bit2me.com/btcpay-server-parche-critico-fallos-seguridad-nginx/",
   "https://news.bit2me.com/ethereum-retraso-glamsterdam-mayo-2027/",
   "https://www.iprofesional.com/finanzas/469928-grupo-galicia-volvio-ganar-plata-morosidad-cedio-noviembre-2026",
   "https://www.iprofesional.com/economia/469924-caputo-jugo-fuerte-y-logro-achicar-la-brecha-entre-el-dolar-oficial-y-el-que-usan-empresas",
@@ -799,20 +791,34 @@
   "https://www.iprofesional.com/finanzas/473126-ramiro-marra-busca-presidir-la-bolsa-de-comercio",
   "https://www.iprofesional.com/finanzas/472607-financiera-de-costantini-proyecto-cuando-el-dolar-superara-2000-pesos",
   "https://es.beincrypto.com/arthur-hayes-prediccion-caida-bitcoin-burbuja-ia/",
-  "https://news.bit2me.com/ethereum-respalda-pq-orbit-consenso-postcuantico/"
+  "https://news.bit2me.com/ethereum-respalda-pq-orbit-consenso-postcuantico/",
+  "https://www.iprofesional.com/finanzas/473375-arca-enero-2027-montos-limite-para-transferencias-y-billeteras-virtuales",
+  "https://www.iprofesional.com/finanzas/473357-deuda-record-vencimientos-pesos-maxima-tension-alerta-city-diciembre-2026",
+  "https://es.beincrypto.com/nvidia-acciones-huang-modelos-ia-clientes/",
+  "https://es.beincrypto.com/michael-dell-director-ejecutivo-del-ano/",
+  "https://es.beincrypto.com/repunte-interes-abierto-xrp-80-millones/",
+  "https://es.beincrypto.com/binance-bhutan-usuarios-contrato-licencia-registrar/",
+  "https://news.bit2me.com/banca-surcoreana-planea-acuerdos-stablecoins/",
+  "https://news.bit2me.com/etf-bitcoin-captan-282-millones-nochebuena/"
  ],
  "inicializado": true,
  "resumen": {
   "fecha": "2026-12-26",
   "titulos": [
    "Arthur Hayes predice un rally de Bitcoin antes de una caída al estilo de 2008",
-   "Ethereum respalda PQ Orbit frente a amenazas cuánticas"
+   "Ethereum respalda PQ Orbit frente a amenazas cuánticas",
+   "Nvidia enfrenta a sus propios clientes mientras su acción cae 41% desde el máximo",
+   "Michael Dell gana el premio a CEO del año. La acción del último ganador cayó 47%",
+   "El interés abierto de XRP sube en 80 millones de dólares. ¿Se aproxima un rally en el precio?",
+   "Binance trasladará cuentas de usuarios a Bután mientras persisten dudas sobre licencias",
+   "Banca surcoreana planea acuerdos masivos con stablecoins",
+   "ETF de Bitcoin al contado captan 282 millones en Nochebuena"
   ]
  },
  "precios_enviado": "2026-12-26",
- "sponsor_enviado": "2026-12-25-13",
+ "sponsor_enviado": "2026-12-26-13",
  "resumen_enviado": "2026-12-25",
  "earn2trade_enviado": "2026-12-25",
  "bybit_articulo_enviado": "2026-12-24",
- "ultima_publicacion": "2026-12-26T09:10:59.326110-03:00"
+ "ultima_publicacion": "2026-12-26T14:43:48.014312-03:00"
 }
