@@ -1,9 +1,5 @@
 {
  "vistos": [
-  "https://es.beincrypto.com/?p=550272",
-  "https://es.beincrypto.com/?p=550268",
-  "https://es.beincrypto.com/?p=550214",
-  "https://es.beincrypto.com/?p=550189",
   "https://es.beincrypto.com/?p=550229",
   "https://es.beincrypto.com/?p=550242",
   "https://es.beincrypto.com/nvidia-reincorpora-jensen-huang-ceo-acciones/",
@@ -799,32 +795,24 @@
   "https://es.beincrypto.com/5-acciones-rally-post-navidad-perspectivas-2027/",
   "https://es.beincrypto.com/hackeo-navideno-de-coinbase-beneficio-q3/",
   "https://es.beincrypto.com/prediccion-wall-street-spacex-acciones-2027-starlink/",
-  "https://news.bit2me.com/?p=69785"
+  "https://news.bit2me.com/?p=69785",
+  "https://www.iprofesional.com/finanzas/473126-ramiro-marra-busca-presidir-la-bolsa-de-comercio",
+  "https://www.iprofesional.com/finanzas/472607-financiera-de-costantini-proyecto-cuando-el-dolar-superara-2000-pesos",
+  "https://es.beincrypto.com/arthur-hayes-prediccion-caida-bitcoin-burbuja-ia/",
+  "https://news.bit2me.com/ethereum-respalda-pq-orbit-consenso-postcuantico/"
  ],
  "inicializado": true,
  "resumen": {
-  "fecha": "2026-12-25",
+  "fecha": "2026-12-26",
   "titulos": [
-   "Starknet (STRK) sube 18% en Navidad, superando a todas las demás monedas del top 100",
-   "Los bancos indios están bajo ataque. ¿Quién paga por el dinero robado?",
-   "¿Quién es la persona más rica en cripto? La respuesta depende de quién cuente",
-   "El S&P 500 podría caer un 15% hasta su mínimo de marzo, advierte un estratega de Wall Street",
-   "Bitcoin recupera los 50,000 dólares en el esperado rally de Santa: ¿56,000 dólares es el siguiente objetivo?",
-   "Bitcoin está a punto de hacer algo que nunca ha hecho. ¿Podrá 2027 solucionarlo?",
-   "Dos expertos del mercado buscan oportunidades más allá de los ganadores de IA para elegir acciones en 2027",
-   "¿Qué pasa con Bitcoin después de que termina una larga racha del Índice del Dólar?",
-   "La acción de Google siempre se ha recuperado después de un año en rojo. ¿Podrá hacerlo en 2027?",
-   "La peor pesadilla de Bitcoin: el regreso de Satoshi y una paradoja de 52 mil millones de dólares",
-   "5 acciones que históricamente tienen un rally después de Navidad",
-   "Hackean Coinbase en Navidad; la pérdida podría superar las ganancias del tercer trimestre",
-   "Por qué Wall Street predice un rally del 56% para las acciones de SpaceX en 2027",
-   "Resumen cripto del 25 de diciembre: jornada en verde, Pump.fun +3 %"
+   "Arthur Hayes predice un rally de Bitcoin antes de una caída al estilo de 2008",
+   "Ethereum respalda PQ Orbit frente a amenazas cuánticas"
   ]
  },
- "precios_enviado": "2026-12-25",
+ "precios_enviado": "2026-12-26",
  "sponsor_enviado": "2026-12-25-13",
  "resumen_enviado": "2026-12-25",
  "earn2trade_enviado": "2026-12-25",
  "bybit_articulo_enviado": "2026-12-24",
- "ultima_publicacion": "2026-12-25T19:10:54.982758-03:00"
+ "ultima_publicacion": "2026-12-26T09:10:59.326110-03:00"
 }
