@@ -1,7 +1,5 @@
 {
  "vistos": [
-  "https://es.beincrypto.com/?p=550426",
-  "https://es.beincrypto.com/?p=550418",
   "https://es.beincrypto.com/?p=550409",
   "https://es.beincrypto.com/?p=550377",
   "https://es.beincrypto.com/?p=550341",
@@ -799,7 +797,9 @@
   "https://es.beincrypto.com/ataque-chino-a-taiwan-acciones-estadounidenses/",
   "https://es.beincrypto.com/bitcoin-acciones-de-oro-eventos-ultima-semana/",
   "https://es.beincrypto.com/debank-hack-error-carteras-reembolsadas/",
-  "https://es.beincrypto.com/veredicto-investigacion-comercial-china-eeuu-tregua/"
+  "https://es.beincrypto.com/veredicto-investigacion-comercial-china-eeuu-tregua/",
+  "https://es.beincrypto.com/cerebras-demanda-riesgo-contable-ia/",
+  "https://es.beincrypto.com/ganancias-nocturnas-sp500-mercado-bursatil-2026/"
  ],
  "inicializado": true,
  "resumen": {
@@ -819,7 +819,9 @@
    "Cómo un ataque chino a Taiwán podría afectar a las acciones estadounidenses mientras la Casa Blanca da la alarma",
    "5 eventos que podrían mover a Bitcoin, el oro y las acciones en la última semana de 2026",
    "Usuarios de Ethereum perdieron dinero por un “Hi” que dicen nunca haber enviado",
-   "¿China impondrá nuevos aranceles a Estados Unidos tras el veredicto de la investigación comercial?"
+   "¿China impondrá nuevos aranceles a Estados Unidos tras el veredicto de la investigación comercial?",
+   "La demanda de Cerebras pone en evidencia un riesgo contable de 36 mil millones de dólares en IA para las grandes tecnológicas",
+   "El S&P 500 obtuvo todas sus ganancias de 2026 mientras la mayoría de los inversores dormía"
   ]
  },
  "precios_enviado": "2026-12-27",
@@ -827,5 +829,5 @@
  "resumen_enviado": "2026-12-26",
  "earn2trade_enviado": "2026-12-25",
  "bybit_articulo_enviado": "2026-12-24",
- "ultima_publicacion": "2026-12-27T19:11:01.804675-03:00"
+ "ultima_publicacion": "2026-12-27T19:25:45.599653-03:00"
 }
