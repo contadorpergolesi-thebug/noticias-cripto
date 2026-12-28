@@ -1,10 +1,5 @@
 {
  "vistos": [
-  "https://es.beincrypto.com/?p=550512",
-  "https://es.beincrypto.com/?p=550494",
-  "https://es.beincrypto.com/?p=550492",
-  "https://es.beincrypto.com/?p=550457",
-  "https://news.bit2me.com/?p=68934",
   "https://news.bit2me.com/?p=68930",
   "https://news.bit2me.com/?p=68928",
   "https://www.iprofesional.com/finanzas/470133-el-dolar-mayorista-bajo-despues-de-siete-ruedas-en-alza-pero-sigue-arriba-de-1600",
@@ -799,7 +794,12 @@
   "https://es.beincrypto.com/?p=553626",
   "https://es.beincrypto.com/alternativa-a-las-acciones-de-amd-2027-jpmorgan-sk-hynix/",
   "https://news.bit2me.com/?p=69836",
-  "https://news.bit2me.com/criptografia-poscuantica-zcash-bitcoin-suben-anthropic/"
+  "https://news.bit2me.com/criptografia-poscuantica-zcash-bitcoin-suben-anthropic/",
+  "https://www.iprofesional.com/finanzas/473544-que-cedears-prometen-ganancias-si-escala-crisis-entre-eeuu-y-cuba",
+  "https://www.iprofesional.com/finanzas/473537-que-pasara-con-acciones-argentinas-tras-la-caida-por-crisis-eeuu-cuba",
+  "https://cripto-contador.com/?p=4985",
+  "https://es.beincrypto.com/padre-de-justin-sun-vendiendo-acciones-de-tron/",
+  "https://es.beincrypto.com/peter-schiff-advertencia-bitcoin-microstrategy-strc/"
  ],
  "inicializado": true,
  "resumen": {
@@ -823,13 +823,16 @@
    "PopDEX distribuye más de $57.000 en el sorteo final MegaPop de 2026",
    "Los inversores en acciones de AMD podrían tener una alternativa mucho más barata en 2027",
    "Resumen cripto del 28 de diciembre: jornada en rojo, Litecoin -8 %",
-   "Criptografía poscuántica: Zcash y Bitcoin suben"
+   "Criptografía poscuántica: Zcash y Bitcoin suben",
+   "Mixers cripto: privacidad, impuestos y riesgos que nadie te cuenta",
+   "El padre de Justin Sun vende 223 millones de dólares en acciones de Tron, pero hay una condición para los demás",
+   "Peter Schiff ve un desastre en camino para MicroStrategy tras su última jugada con Bitcoin"
   ]
  },
  "precios_enviado": "2026-12-28",
  "sponsor_enviado": "2026-12-27-13",
  "resumen_enviado": "2026-12-27",
  "earn2trade_enviado": "2026-12-25",
- "bybit_articulo_enviado": "2026-12-24",
- "ultima_publicacion": "2026-12-28T17:10:59.407662-03:00"
+ "bybit_articulo_enviado": "2026-12-28",
+ "ultima_publicacion": "2026-12-28T19:11:12.478470-03:00"
 }
