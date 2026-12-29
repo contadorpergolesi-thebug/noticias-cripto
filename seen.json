@@ -1,11 +1,5 @@
 {
  "vistos": [
-  "https://news.bit2me.com/?p=68928",
-  "https://www.iprofesional.com/finanzas/470133-el-dolar-mayorista-bajo-despues-de-siete-ruedas-en-alza-pero-sigue-arriba-de-1600",
-  "https://www.iprofesional.com/finanzas/470162-que-hay-tras-desplome-de-acciones-de-gigantes-de-ia-en-wall-street",
-  "https://www.iprofesional.com/finanzas/469524-nueva-billetera-paga-hasta-21-por-ciento-de-tasa-por-los-pesos-en-cuenta",
-  "https://www.iprofesional.com/economia/470149-cuales-son-los-9-cambios-que-introduce-reforma-del-banco-central-aprobada-en-camara-de-diputados",
-  "https://www.iprofesional.com/finanzas/470125-elecciones-2027-la-advertencia-de-jp-morgan-sobre-los-bonos",
   "https://www.iprofesional.com/finanzas/470122-las-bolsas-de-europa-y-a-avanzan-por-el-repunte-de-las-tecnologicas",
   "https://www.iprofesional.com/finanzas/470065-que-ven-los-bancos-en-las-compras-diarias-de-dolares-por-home-banking",
   "https://www.iprofesional.com/finanzas/470111-dolar-blue-alerta-maniobras-gobierno-mercados-noviembre-2026",
@@ -799,35 +793,24 @@
   "https://cripto-contador.com/?p=4985",
   "https://es.beincrypto.com/padre-de-justin-sun-vendiendo-acciones-de-tron/",
   "https://es.beincrypto.com/peter-schiff-advertencia-bitcoin-microstrategy-strc/",
-  "https://es.beincrypto.com/acciones-tierras-raras-ia-comercio-2027/"
+  "https://es.beincrypto.com/acciones-tierras-raras-ia-comercio-2027/",
+  "https://es.beincrypto.com/kazajistan-comienza-enviar-bitcoin-minado-reserva-cripto/",
+  "https://es.beincrypto.com/rusia-ley-mineria-cripto-5-anos-prision/",
+  "https://es.beincrypto.com/tron-agrega-200000-cuentas-pero-hay-un-pero/",
+  "https://es.beincrypto.com/goldman-sachs-nvidia-acciones-2027-operaciones/",
+  "https://news.bit2me.com/mica-registro-esma-fallos-licencias/",
+  "https://news.bit2me.com/tokenizacion-acciones-paris-liderar-mercado-2030/"
  ],
  "inicializado": true,
  "resumen": {
-  "fecha": "2026-12-28",
+  "fecha": "2026-12-29",
   "titulos": [
-   "Bitcoin cayó casi 4% la última vez que Estados Unidos rescató el yen, y ese nivel está cerca",
-   "El precio de XRP ha caído a finales de cada año desde 2018: ¿qué pasó en cada enero?",
-   "¿Mt. Gox está a punto de vender su Bitcoin? Dónde fueron los 34.358 BTC",
-   "Por qué los mineros de Bitcoin están en el centro del rally del 49% en el precio de Starknet",
-   "Los mercados de petróleo, Bitcoin y oro reaccionan mientras Trump toma medidas contra Cuba",
-   "¿Puede la comunidad de XRP quemar el escrow de Ripple sin Ripple? Las reglas, explicadas",
-   "Donald Trump nombrado el enemigo más peligroso de Estados Unidos. No es un país",
-   "¿Está el nombre de Satoshi oculto en el Whitepaper de Bitcoin? Un director de Coinbase lo comprobó",
-   "Ucrania regula las criptomonedas e impone un 23% de impuestos",
-   "Criptografía poscuántica: aviso a banca y cripto en EE. UU.",
-   "Hacker de Coinbase probó Kraken y KuCoin antes de robo de 87.5 millones de dólares",
-   "¿Cómo reaccionó el mercado de valores de Estados Unidos al ataque de Trump contra Cuba?",
-   "¿Bitmine ha terminado de comprar Ethereum? ¿Pausa por las fiestas o fin de la oferta?",
-   "Tether y la policía de Singapur recuperan 3,8 millones de dólares",
-   "China amplía su veto a la minería de Bitcoin",
-   "PopDEX distribuye más de $57.000 en el sorteo final MegaPop de 2026",
-   "Los inversores en acciones de AMD podrían tener una alternativa mucho más barata en 2027",
-   "Resumen cripto del 28 de diciembre: jornada en rojo, Litecoin -8 %",
-   "Criptografía poscuántica: Zcash y Bitcoin suben",
-   "Mixers cripto: privacidad, impuestos y riesgos que nadie te cuenta",
-   "El padre de Justin Sun vende 223 millones de dólares en acciones de Tron, pero hay una condición para los demás",
-   "Peter Schiff ve un desastre en camino para MicroStrategy tras su última jugada con Bitcoin",
-   "¿Podrían las acciones de tierras raras convertirse en la próxima gran oportunidad de IA en 2027?"
+   "Kazajistán comienza a enviar el Bitcoin minado a su reserva estatal de criptomonedas",
+   "La ley de minería cripto de Rusia establece hasta 5 años de prisión, pero pocos mineros llegarán a enfrentarlo",
+   "TRON (TRX) suma 200.000 cuentas al día, pero hay un inconveniente",
+   "Ex vicepresidente de Goldman Sachs nombra 3 operaciones bursátiles para 2027",
+   "MiCA: el registro de la ESMA acumula fallos",
+   "Tokenización de acciones: París busca liderar el mercado"
   ]
  },
  "precios_enviado": "2026-12-28",
@@ -835,5 +818,5 @@
  "resumen_enviado": "2026-12-28",
  "earn2trade_enviado": "2026-12-25",
  "bybit_articulo_enviado": "2026-12-28",
- "ultima_publicacion": "2026-12-28T21:11:00.480585-03:00"
+ "ultima_publicacion": "2026-12-29T09:10:52.641269-03:00"
 }
