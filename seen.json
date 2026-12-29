@@ -1,8 +1,5 @@
 {
  "vistos": [
-  "https://news.bit2me.com/?p=68968",
-  "https://news.bit2me.com/?p=68966",
-  "https://news.bit2me.com/?p=68964",
   "https://www.iprofesional.com/economia/470303-bcra-aprovecho-viento-a-favor-y-volvio-a-comprar-dolares-tras-4-ruedas",
   "https://www.iprofesional.com/finanzas/470302-wall-street-festeja-rebote-explosivo-brasil-prende-fuego-mercados-regionales",
   "https://www.iprofesional.com/finanzas/470240-el-riesgo-pais-baja-con-fuerza-tras-semanas-de-tension-y-perfora-los-1000-puntos-basicos",
@@ -799,7 +796,10 @@
   "https://es.beincrypto.com/brasil-gana-titulo-mundial-en-hackathon-de-solana-y-asegura-casi-un-millon-de-dolares/",
   "https://es.beincrypto.com/juez-bloquea-coinbase-kalshi-perpetuos-de-acciones/",
   "https://news.bit2me.com/reino-unido-aclara-impuesto-fondos-tokenizados/",
-  "https://www.iprofesional.com/finanzas/473253-inversiones-segun-perfil-cuanto-podes-ganar-perder-conviene-elegir-diciembre-2026"
+  "https://www.iprofesional.com/finanzas/473253-inversiones-segun-perfil-cuanto-podes-ganar-perder-conviene-elegir-diciembre-2026",
+  "https://www.iprofesional.com/finanzas/473554-la-accion-bancaria-que-esquiva-la-crisis-y-puede-subir-hasta-90-por-ciento-segun-broker",
+  "https://www.iprofesional.com/finanzas/473666-dolar-inflacion-y-actividad-que-consultoras-acertaron-y-cuales-erraron-sus-pronosticos",
+  "https://news.bit2me.com/?p=69857"
  ],
  "inicializado": true,
  "resumen": {
@@ -826,7 +826,8 @@
    "Un juez sacude el plan de Hyperliquid para América, pero hay un beneficio inesperado",
    "Brasil gana el título mundial en el hackathon de Solana y asegura cerca de 1 millón de dólares",
    "Juez de EE. UU. bloquea los perpetuos de acciones de Coinbase y Kalshi semanas después de su lanzamiento",
-   "Reino Unido aclara impuesto del 0,5% a fondos tokenizados"
+   "Reino Unido aclara impuesto del 0,5% a fondos tokenizados",
+   "Resumen cripto del 29 de diciembre: mercado mixto, Algorand +9 %"
   ]
  },
  "precios_enviado": "2026-12-29",
@@ -834,5 +835,5 @@
  "resumen_enviado": "2026-12-28",
  "earn2trade_enviado": "2026-12-29",
  "bybit_articulo_enviado": "2026-12-28",
- "ultima_publicacion": "2026-12-29T17:07:16.398026-03:00"
+ "ultima_publicacion": "2026-12-29T17:29:45.396421-03:00"
 }
