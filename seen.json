@@ -1,8 +1,5 @@
 {
  "vistos": [
-  "https://es.beincrypto.com/?p=550748",
-  "https://news.bit2me.com/?p=69004",
-  "https://news.bit2me.com/?p=69002",
   "https://news.bit2me.com/?p=69000",
   "https://news.bit2me.com/?p=68998",
   "https://news.bit2me.com/?p=68996",
@@ -799,7 +796,10 @@
   "https://es.beincrypto.com/satoshi-mineria-bitcoin-playstation-3/",
   "https://es.beincrypto.com/agentes-ia-seguridad-billetera-cripto-2027/",
   "https://es.beincrypto.com/investigador-ethereum-ia-ataca-cifrado-estadounidense/",
-  "https://es.beincrypto.com/retraso-lanzamiento-starlink-elon-musk-india/"
+  "https://es.beincrypto.com/retraso-lanzamiento-starlink-elon-musk-india/",
+  "https://www.iprofesional.com/economia/473801-el-bcra-anticipo-su-estrategia-para-2027-y-revelo-que-hara-con-el-dolar-y-las-reservas",
+  "https://www.iprofesional.com/finanzas/473539-reconocido-economista-decreta-el-fin-del-negocio-del-carry-trade-en-2027",
+  "https://es.beincrypto.com/minutas-fed-peligro-ciberseguridad-economia-eeuu/"
  ],
  "inicializado": true,
  "resumen": {
@@ -822,7 +822,8 @@
    "Publicación viral afirma que Satoshi minó Bitcoin con una PlayStation 3. ¿Es cierto?",
    "Cómo la IA ha cambiado el manual de seguridad de wallets cripto para 2027",
    "Nuevo avance en IA podría amenazar las passkeys de Google y Apple",
-   "India responde a la afirmación de Ambani de Elon Musk. ¿SpaceX finalmente está lista para beneficiarse?"
+   "India responde a la afirmación de Ambani de Elon Musk. ¿SpaceX finalmente está lista para beneficiarse?",
+   "Las minutas de la Fed señalan un peligro para la economía de Estados Unidos que no es la inflación"
   ]
  },
  "precios_enviado": "2026-12-30",
@@ -830,5 +831,5 @@
  "resumen_enviado": "2026-12-29",
  "earn2trade_enviado": "2026-12-29",
  "bybit_articulo_enviado": "2026-12-28",
- "ultima_publicacion": "2026-12-30T15:10:50.610427-03:00"
+ "ultima_publicacion": "2026-12-30T16:41:08.408028-03:00"
 }
