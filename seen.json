@@ -1,8 +1,5 @@
 {
  "vistos": [
-  "https://www.iprofesional.com/finanzas/470302-wall-street-festeja-rebote-explosivo-brasil-prende-fuego-mercados-regionales",
-  "https://www.iprofesional.com/finanzas/470240-el-riesgo-pais-baja-con-fuerza-tras-semanas-de-tension-y-perfora-los-1000-puntos-basicos",
-  "https://www.iprofesional.com/finanzas/470267-adrs-saltan-hasta-5-en-wall-street-y-acompanan-el-rebote-de-los-mercados-globales",
   "https://www.iprofesional.com/finanzas/470261-el-dolar-que-usan-las-empresas-cae-mas-del-4-y-se-achica-la-brecha-con-el-oficial",
   "https://www.iprofesional.com/finanzas/470270-arranco-el-black-friday-bancos-lanzan-bateria-de-descuentos-y-cuotas-sin-interes",
   "https://www.iprofesional.com/finanzas/470254-caputo-hablo-del-dolar-y-descarto-preocupacion-por-la-volatilidad",
@@ -799,7 +796,10 @@
   "https://www.iprofesional.com/finanzas/473554-la-accion-bancaria-que-esquiva-la-crisis-y-puede-subir-hasta-90-por-ciento-segun-broker",
   "https://www.iprofesional.com/finanzas/473666-dolar-inflacion-y-actividad-que-consultoras-acertaron-y-cuales-erraron-sus-pronosticos",
   "https://news.bit2me.com/?p=69857",
-  "https://www.iprofesional.com/finanzas/473671-cuales-son-los-balnearios-de-la-costa-con-menos-bancos-y-cajeros"
+  "https://www.iprofesional.com/finanzas/473671-cuales-son-los-balnearios-de-la-costa-con-menos-bancos-y-cajeros",
+  "https://www.iprofesional.com/finanzas/473702-los-bancos-permaneceran-cerrados-por-4-dias-que-operaciones-se-podran-realizar",
+  "https://www.iprofesional.com/finanzas/473690-el-bcra-no-intervino-y-el-gobierno-cierra-el-ano-con-el-dolar-en-calma",
+  "https://es.beincrypto.com/zcash-vs-ethereum-defensas-cuanticas/"
  ],
  "inicializado": true,
  "resumen": {
@@ -827,13 +827,14 @@
    "Brasil gana el título mundial en el hackathon de Solana y asegura cerca de 1 millón de dólares",
    "Juez de EE. UU. bloquea los perpetuos de acciones de Coinbase y Kalshi semanas después de su lanzamiento",
    "Reino Unido aclara impuesto del 0,5% a fondos tokenizados",
-   "Resumen cripto del 29 de diciembre: mercado mixto, Algorand +9 %"
+   "Resumen cripto del 29 de diciembre: mercado mixto, Algorand +9 %",
+   "Zcash y Ethereum eligen defensas cuánticas muy diferentes tras advertencia de Estados Unidos"
   ]
  },
  "precios_enviado": "2026-12-29",
  "sponsor_enviado": "2026-12-29-13",
- "resumen_enviado": "2026-12-28",
+ "resumen_enviado": "2026-12-29",
  "earn2trade_enviado": "2026-12-29",
  "bybit_articulo_enviado": "2026-12-28",
- "ultima_publicacion": "2026-12-29T17:29:45.396421-03:00"
+ "ultima_publicacion": "2026-12-29T21:11:05.862222-03:00"
 }
