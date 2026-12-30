@@ -1,12 +1,5 @@
 {
  "vistos": [
-  "https://news.bit2me.com/?p=68998",
-  "https://news.bit2me.com/?p=68996",
-  "https://www.iprofesional.com/finanzas/470357-caputo-busca-dolares-para-pagar-deuda-swap-con-china-y-reservas-del-bcra",
-  "https://www.iprofesional.com/finanzas/470290-guru-de-la-city-avisa-vamos-a-una-suba-de-acciones-y-bonos",
-  "https://www.iprofesional.com/finanzas/470332-el-dolar-y-el-riesgo-pais-cayeron-y-el-gobierno-cree-que-las-turbulencias-ya-son-historia",
-  "https://www.iprofesional.com/finanzas/470329-caputo-ratifico-que-usara-el-swap-con-china-para-garantizar-los-vencimientos-del-2027",
-  "https://www.iprofesional.com/finanzas/470327-banco-provincia-bajo-la-tasa-y-asi-queda-la-cuota-de-un-prestamo-de-2-millones",
   "https://www.iprofesional.com/finanzas/470240-el-riesgo-pais-cayo-10-por-debajo-de-los-1000-puntos-y-los-adr-saltaron-hasta-6-5-por-ciento",
   "https://www.iprofesional.com/economia/470319-dolar-argentinos-ya-compran-mas-de-us2500-millones-por-mes",
   "https://es.beincrypto.com/?p=550846",
@@ -799,7 +792,14 @@
   "https://www.iprofesional.com/economia/473801-el-bcra-anticipo-su-estrategia-para-2027-y-revelo-que-hara-con-el-dolar-y-las-reservas",
   "https://www.iprofesional.com/finanzas/473539-reconocido-economista-decreta-el-fin-del-negocio-del-carry-trade-en-2027",
   "https://es.beincrypto.com/minutas-fed-peligro-ciberseguridad-economia-eeuu/",
-  "https://www.iprofesional.com/finanzas/473803-deuda-puso-alerta-gobierno-mayor-riesgo-financiero-diciembre-2026"
+  "https://www.iprofesional.com/finanzas/473803-deuda-puso-alerta-gobierno-mayor-riesgo-financiero-diciembre-2026",
+  "https://www.iprofesional.com/finanzas/473828-morosidad-bancaria-baja-trampa-contable-genera-preocupacion-ahorristas-diciembre-2026",
+  "https://www.iprofesional.com/finanzas/473817-en-que-invertir-en-2027-tras-desplome-de-acciones-de-hasta-47-por-ciento",
+  "https://www.iprofesional.com/economia/473820-el-bcra-cerro-el-ano-sin-compras-pero-acumulo-mas-de-17100-millones-dolares-en-todo-2026",
+  "https://www.iprofesional.com/finanzas/473809-comercios-podran-negociar-cupones-de-venta-con-tarjeta-para-cobrar-antes",
+  "https://www.iprofesional.com/finanzas/473815-el-dolar-oficial-subio-solo-12-en-todo-el-ano-menos-de-la-mitad-de-la-inflacion",
+  "https://es.beincrypto.com/precio-zec-titulares-zcash-desarrollador-principal/",
+  "https://news.bit2me.com/?p=69870"
  ],
  "inicializado": true,
  "resumen": {
@@ -823,7 +823,9 @@
    "Cómo la IA ha cambiado el manual de seguridad de wallets cripto para 2027",
    "Nuevo avance en IA podría amenazar las passkeys de Google y Apple",
    "India responde a la afirmación de Ambani de Elon Musk. ¿SpaceX finalmente está lista para beneficiarse?",
-   "Las minutas de la Fed señalan un peligro para la economía de Estados Unidos que no es la inflación"
+   "Las minutas de la Fed señalan un peligro para la economía de Estados Unidos que no es la inflación",
+   "Los holders de Zcash podrían estar poniendo en riesgo su rally de 1.000 dólares",
+   "Resumen cripto del 30 de diciembre: jornada en verde, Starknet +22 %"
   ]
  },
  "precios_enviado": "2026-12-30",
@@ -831,5 +833,5 @@
  "resumen_enviado": "2026-12-29",
  "earn2trade_enviado": "2026-12-29",
  "bybit_articulo_enviado": "2026-12-28",
- "ultima_publicacion": "2026-12-30T16:41:08.408028-03:00"
+ "ultima_publicacion": "2026-12-30T19:11:01.044240-03:00"
 }
