@@ -1,7 +1,5 @@
 {
  "vistos": [
-  "https://news.bit2me.com/?p=69039",
-  "https://news.bit2me.com/?p=69037",
   "https://news.bit2me.com/?p=69035",
   "https://news.bit2me.com/?p=69033",
   "https://news.bit2me.com/?p=69031",
@@ -799,7 +797,9 @@
   "https://es.beincrypto.com/advertencia-binance-iphone-safari/",
   "https://es.beincrypto.com/por-que-las-acciones-de-tesla-cayeron-a-pesar-de-grandes-ventas/",
   "https://es.beincrypto.com/retraso-desbloqueo-escrow-xrp-externos-ripple/",
-  "https://news.bit2me.com/?p=69885"
+  "https://news.bit2me.com/?p=69885",
+  "https://es.beincrypto.com/caida-precio-bitcoin-eeuu-israel-iran-ataques-2027/",
+  "https://es.beincrypto.com/senal-dominancia-usdt-bitcoin-altcoins/"
  ],
  "inicializado": true,
  "resumen": {
@@ -823,13 +823,15 @@
    "Binance emite advertencia de seguridad crítica para usuarios de iPhone",
    "Las acciones de Tesla tuvieron su peor año desde 2022, a pesar del aumento en ventas. ¿Por qué?",
    "Por qué el desbloqueo de 752 millones de dólares en XRP por parte de Ripple tardó casi 12 horas",
-   "Resumen cripto del 1 de enero: jornada en verde, Near Protocol +7 %"
+   "Resumen cripto del 1 de enero: jornada en verde, Near Protocol +7 %",
+   "Ataques de Estados Unidos e Israel contra Irán eliminan la recuperación de Año Nuevo de Bitcoin",
+   "La dominancia de USDT muestra una señal no vista desde el colapso de FTX"
   ]
  },
  "precios_enviado": "2027-01-01",
  "sponsor_enviado": "2027-01-01-13",
- "resumen_enviado": "2026-12-31",
+ "resumen_enviado": "2027-01-01",
  "earn2trade_enviado": "2027-01-01",
  "bybit_articulo_enviado": "2026-12-31",
- "ultima_publicacion": "2027-01-01T19:10:52.068868-03:00"
+ "ultima_publicacion": "2027-01-01T21:10:45.189994-03:00"
 }
